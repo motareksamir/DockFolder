@@ -17,9 +17,13 @@ Group several apps behind one Dock icon. Click it and the apps open in a small p
 
 ## Download
 
-The first version isn't out yet. When it is, you'll find it under [Releases](https://github.com/motareksamir/DockFolder/releases).
+**[Download DockFolder](https://github.com/motareksamir/DockFolder/releases/latest/download/DockFolder.zip)** for macOS 14 or later, on Apple silicon and Intel Macs. It's signed and notarized by Apple.
 
-You'll need macOS 14 or later.
+1. Open the zip and move DockFolder to your Applications folder.
+2. Open DockFolder and choose **Clean Up Dock** to group the apps already in your Dock. Or create a folder, add apps and choose **Add to Dock**.
+3. Click a folder in the Dock to open it.
+
+See [Releases](https://github.com/motareksamir/DockFolder/releases) for all versions.
 
 ## Good to know
 
