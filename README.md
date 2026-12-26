@@ -1,10 +1,14 @@
-<img src="icon.png" width="128" alt="DockFolder icon">
+<img src="images/icon.png" width="96" alt="DockFolder icon">
 
 # DockFolder
+
+![Illustration of a Dock with three app folders, one of them open above its icon](images/banner.jpg)
 
 App folders for the Mac Dock. Free.
 
 Group several apps behind one Dock icon. Click it and the apps open in a small popup beside the Dock.
+
+![Illustration of a crowded Dock with 16 icons, and the same apps grouped into 7 icons](images/before-after.jpg)
 
 ## Features
 
@@ -14,6 +18,10 @@ Group several apps behind one Dock icon. Click it and the apps open in a small p
 - **Clean Up Dock**: suggests folders for the loose apps in your Dock
 - A backup before every Dock change, so you can undo it
 - No account and no tracking
+
+![The DockFolder window with the settings of a Browsers folder](images/settings.jpg)
+
+![The Clean Up Dock window suggesting a Chat folder and a Utilities folder](images/cleanup.jpg)
 
 ## Download
 
@@ -27,6 +35,7 @@ See [Releases](https://github.com/motareksamir/DockFolder/releases) for all vers
 
 ## Good to know
 
+- The Dock pictures at the top are illustrations. The two window pictures are screenshots of the app.
 - Running apps still appear in the Dock on their own. macOS doesn't let apps change that.
 - The Dock restarts for a moment when you add, update or remove a folder.
 - DockFolder creates a small app for each folder in `~/Applications/DockFolder`. That's how each folder gets its own Dock icon.
