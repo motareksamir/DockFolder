@@ -13,10 +13,13 @@ Group several apps behind one Dock icon. Click it and the apps open in a small p
 ## Features
 
 - As many folders as you like, each with its own Dock icon
-- Icons drawn from the apps inside, or a color and symbol you pick
+- Apps, files, folders and web links together in one folder
+- Icons drawn from the items inside, or a color and symbol you pick. They update when you finish editing.
 - Grid or list popup, with a dot under running apps
+- **Quit all** closes a folder's running apps together, and each app can still ask to save
+- A keyboard shortcut for each folder
 - **Clean Up Dock**: suggests folders for the loose apps in your Dock
-- A backup before every Dock change, so you can undo it
+- A backup before folders are added to or removed from your Dock, so you can undo it
 - No account and no tracking
 
 ![The DockFolder window with the settings of a Browsers folder](images/settings.jpg)
@@ -33,12 +36,19 @@ Group several apps behind one Dock icon. Click it and the apps open in a small p
 
 See [Releases](https://github.com/motareksamir/DockFolder/releases) for all versions.
 
+## Why not just use a Finder folder?
+
+You can put app aliases in a folder and drag it to the Dock, and that may be all you need. DockFolder adds folders on the apps side of the Dock, icons made from the items inside, dots for running apps, Quit all, keyboard shortcuts and automatic grouping.
+
 ## Good to know
 
 - The Dock pictures at the top are illustrations. The two window pictures are screenshots of the app.
 - Running apps still appear in the Dock on their own. macOS doesn't let apps change that.
 - The Dock restarts for a moment when you add, update or remove a folder.
 - DockFolder creates a small app for each folder in `~/Applications/DockFolder`. That's how each folder gets its own Dock icon.
+- If you set a keyboard shortcut, a small helper runs in the background to listen for it. It only sees the shortcuts you choose.
+- The only thing DockFolder asks the internet for is the latest version number from GitHub, and only if you check for updates or allow automatic checks.
+- DockFolder was built with help from Claude, an AI assistant.
 
 ## Uninstall
 
